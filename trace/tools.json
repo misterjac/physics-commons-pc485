@@ -1,0 +1,74 @@
+{
+  "scope": "Redacted contribution-specific file creation events from the Codex session and complete numerical command/output replays. All commands use repository-relative paths.",
+  "development": [
+    {
+      "start_utc": "2026-12-09T21:43:28.843Z",
+      "tool": "local shell",
+      "created_files": [
+        "silver.csv",
+        "silver.py"
+      ],
+      "contents": "See the respective files in the materials."
+    },
+    {
+      "start_utc": "2026-12-09T21:44:20.257Z",
+      "tool": "local shell",
+      "created_files": [
+        "bounds.py"
+      ],
+      "contents": "See the respective files in the materials."
+    },
+    {
+      "start_utc": "2026-12-09T21:45:08.960Z",
+      "tool": "local shell",
+      "created_files": [
+        "certify.py"
+      ],
+      "contents": "See the respective files in the materials."
+    },
+    {
+      "start_utc": "2026-12-09T21:46:06.139Z",
+      "tool": "local shell",
+      "created_files": [
+        "protocol.py"
+      ],
+      "contents": "See the respective files in the materials."
+    },
+    {
+      "start_utc": "2026-12-09T21:47:13.766Z",
+      "tool": "local shell",
+      "created_files": [
+        "verify.py",
+        "independent.py"
+      ],
+      "contents": "See the respective files in the materials."
+    },
+    {
+      "start_utc": "2026-12-09T21:49:03.487Z",
+      "tool": "local shell",
+      "created_files": [
+        "proof.md",
+        "README.md",
+        "audit.md",
+        "log.md"
+      ],
+      "contents": "See the respective files in the materials."
+    }
+  ],
+  "replay": [
+    {
+      "tool": "local shell",
+      "start_utc": "2026-12-09T21:50:37.194440+00:00",
+      "command": "python3 -I -B verify.py",
+      "exit_code": 0,
+      "stdout": "Four equally weighted species per mechanism. Exact matching rates at T=300,240,200 K.\nStep 300 to 200 K: s=0.00646953s t=150.897s; covariances/variance=0.06376170,0.07419653; gap=0.01043483.\nOrdinary Lorentzian sum with tau0=1e-14s: relative power residual <= 0.04270; five slope bars passed.\nOrdinary Lorentzian sum with tau0=1e-13s: relative power residual <= 0.05633; five slope bars passed.\nOrdinary Lorentzian sum with tau0=1e-12s: relative power residual <= 0.06993; five slope bars passed.\nOrdinary Lorentzian sum with tau0=1e-11s: relative power residual <= 0.08617; five slope bars passed.\nE=0 to 0.50, scale=1.410, certified_lower_margin=1.000995, nominal=0.0089307, with_power_tolerance=0.0109152\nE=1.20 to 1.80, scale=1.952, certified_lower_margin=1.000605, nominal=0.0007873, with_power_tolerance=0.0009623\nCertified shares on continuous energy and attempt-time ranges: middle band exceeds 98.8%.\n"
+    },
+    {
+      "tool": "local shell",
+      "start_utc": "2026-12-09T21:50:38.043203+00:00",
+      "command": "python3 -B independent.py",
+      "exit_code": 0,
+      "stdout": "Two-state continuous-time transition matrices reproduce both step covariances within 1e-12.\nRecovered shared-rate joint weights by two Hankel pencils and a rectangular Vandermonde inversion.\n"
+    }
+  ]
+}

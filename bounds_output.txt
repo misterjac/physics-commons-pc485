@@ -1,0 +1,3 @@
+E=0 to 0.50, scale=1.410, certified_lower_margin=1.000995, nominal=0.0089307, with_power_tolerance=0.0109152
+E=1.20 to 1.80, scale=1.952, certified_lower_margin=1.000605, nominal=0.0007873, with_power_tolerance=0.0009623
+fraction of measured 20 Hz power at target in (.5,1.2) eV >= 0.988122

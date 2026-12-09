@@ -1,0 +1,9 @@
+Four equally weighted species per mechanism. Exact matching rates at T=300,240,200 K.
+Step 300 to 200 K: s=0.00646953s t=150.897s; covariances/variance=0.06376170,0.07419653; gap=0.01043483.
+Ordinary Lorentzian sum with tau0=1e-14s: relative power residual <= 0.04270; five slope bars passed.
+Ordinary Lorentzian sum with tau0=1e-13s: relative power residual <= 0.05633; five slope bars passed.
+Ordinary Lorentzian sum with tau0=1e-12s: relative power residual <= 0.06993; five slope bars passed.
+Ordinary Lorentzian sum with tau0=1e-11s: relative power residual <= 0.08617; five slope bars passed.
+E=0 to 0.50, scale=1.410, certified_lower_margin=1.000995, nominal=0.0089307, with_power_tolerance=0.0109152
+E=1.20 to 1.80, scale=1.952, certified_lower_margin=1.000605, nominal=0.0007873, with_power_tolerance=0.0009623
+Certified shares on continuous energy and attempt-time ranges: middle band exceeds 98.8%.
