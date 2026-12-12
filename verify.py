@@ -27,7 +27,7 @@ for tau in sorted(set(float(r['tau_s']) for r in ensembles)):
             eps=1e-5
             slope=1-(math.log(shape(20*math.exp(eps)))-math.log(shape(20*math.exp(-eps))))/(2*eps)
             assert abs(slope-(1+(444-y)/255))<float(r['halfheight_px'])/255+2e-6
-    print(f'Ordinary Lorentzian sum with tau0={tau:.0e}s: relative power residual <= {max_power:.5f}; five slope bars passed.')
+    print(f'Ordinary Lorentzian sum with tau0={tau:.0e}s: relative power residual <= {max_power:.5f}; five local-slope proxies within digitized bars.')
     assert max_power<.09
 a=certify(COLD,'0','.50',D('1e-11'))
 b=certify(HOT,'1.20','1.80',D('1e-14'))

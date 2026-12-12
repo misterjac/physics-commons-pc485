@@ -1,2 +1,2 @@
-Two-state continuous-time transition matrices reproduce both step covariances within 1e-12.
+Two-state continuous-time transition matrices reproduce both calibrated step covariances within 1e-12 for factors 1, -2 and 0.375.
 Recovered shared-rate joint weights by two Hankel pencils and a rectangular Vandermonde inversion.

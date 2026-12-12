@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-12",
+  "kind": "Review response. Reproduction commands and captured stdout, with local input paths shortened to file names.",
+  "interpreter": "Python 3.12",
+  "runs": [
+    {
+      "program": "verify.py",
+      "arguments": [],
+      "return_code": 0,
+      "output_file": "check_output.txt",
+      "identical": true,
+      "stdout": "Four equally weighted species per mechanism. Exact matching rates at T=300,240,200 K.\nStep 300 to 200 K: s=0.00646953s t=150.897s; covariances/variance=0.06376170,0.07419653; gap=0.01043483.\nOrdinary Lorentzian sum with tau0=1e-14s: relative power residual <= 0.04270; five local-slope proxies within digitized bars.\nOrdinary Lorentzian sum with tau0=1e-13s: relative power residual <= 0.05633; five local-slope proxies within digitized bars.\nOrdinary Lorentzian sum with tau0=1e-12s: relative power residual <= 0.06993; five local-slope proxies within digitized bars.\nOrdinary Lorentzian sum with tau0=1e-11s: relative power residual <= 0.08617; five local-slope proxies within digitized bars.\nE=0 to 0.50, scale=1.410, certified_lower_margin=1.000995, nominal=0.0089307, with_power_tolerance=0.0109152\nE=1.20 to 1.80, scale=1.952, certified_lower_margin=1.000605, nominal=0.0007873, with_power_tolerance=0.0009623\nCertified shares on continuous energy and attempt-time ranges: middle band exceeds 98.8%.\n",
+      "script_sha256": "990c2628dc9faeac948d910fe429e4e53da3cc63f92af5df716c450c581dd86e"
+    },
+    {
+      "program": "independent.py",
+      "arguments": [],
+      "return_code": 0,
+      "output_file": "independent_output.txt",
+      "identical": true,
+      "stdout": "Two-state continuous-time transition matrices reproduce both calibrated step covariances within 1e-12 for factors 1, -2 and 0.375.\nRecovered shared-rate joint weights by two Hankel pencils and a rectangular Vandermonde inversion.\n",
+      "script_sha256": "6eba5d7263d66a421fea73f0c152154448da0583096c69c236b9d0afa286558f"
+    },
+    {
+      "program": "silver.py",
+      "arguments": [],
+      "return_code": 0,
+      "output_file": "silver_output.txt",
+      "identical": true,
+      "stdout": "tau0=1e-14s max_relative_power_error=0.04270 active=29\n  local 20 Hz slope proxies 1.2392 0.9745 1.0431 0.8314 0.7922\n  noise-weighted E at 399.45K: mean=0.9428 eV; fraction below .85 eV=0.0132\ntau0=1e-13s max_relative_power_error=0.05633 active=27\n  local 20 Hz slope proxies 1.2392 1.0376 1.0431 0.8314 0.7922\n  noise-weighted E at 399.45K: mean=0.8642 eV; fraction below .85 eV=0.1799\ntau0=1e-12s max_relative_power_error=0.06993 active=27\n  local 20 Hz slope proxies 1.2392 1.1216 1.0431 0.8941 0.7922\n  noise-weighted E at 399.45K: mean=0.7835 eV; fraction below .85 eV=0.9835\ntau0=1e-11s max_relative_power_error=0.08617 active=26\n  local 20 Hz slope proxies 1.2392 1.1353 1.0431 0.8314 0.7922\n  noise-weighted E at 399.45K: mean=0.7051 eV; fraction below .85 eV=0.9997\nfinite-frequency slope across factor 2\n  tau0=1e-14s max_relative_power_error=0.04000\n  tau0=1e-11s max_relative_power_error=0.08551\nfinite-frequency slope across factor 10\n  tau0=1e-14s max_relative_power_error=0.04057\n  tau0=1e-11s max_relative_power_error=0.11322\n",
+      "script_sha256": "e9920a5428de931f272af90db37aee645ac9213ff979d577ae7444f0f0782d53"
+    },
+    {
+      "program": "bounds.py",
+      "arguments": [],
+      "return_code": 0,
+      "output_file": null,
+      "stdout": "E in [0.00,0.50] eV: nominal upper fraction 0.006332; with 10% relative power envelope 0.007739\n  coefficients (zero-based noise mark and weight): 0,1.056863837 2,3.496452996e-06 3,8.340668155e-06 4,1.287613897e-05 5,1.438436953e-05 6,9.655965366e-05 7,9.044439397e-05 9,0.005425305442\nE in [1.20,1.80] eV: nominal upper fraction 0.000403; with 10% relative power envelope 0.000493\n  coefficients (zero-based noise mark and weight): 22,0.001410686029\n",
+      "script_sha256": "b550301d187d71e275708a9a58a3c740a160d54106d39e4b8b298d403073aa67",
+      "comparison": "Repeated proposal run. The separate certify.py run checks the published bound."
+    },
+    {
+      "program": "certify.py",
+      "arguments": [],
+      "return_code": 0,
+      "output_file": "bounds_output.txt",
+      "identical": true,
+      "stdout": "E=0 to 0.50, scale=1.410, certified_lower_margin=1.000995, nominal=0.0089307, with_power_tolerance=0.0109152\nE=1.20 to 1.80, scale=1.952, certified_lower_margin=1.000605, nominal=0.0007873, with_power_tolerance=0.0009623\nfraction of measured 20 Hz power at target in (.5,1.2) eV >= 0.988122\n",
+      "script_sha256": "40f6b42243d47b4baa142acec182ae03bddb31e8c87ff7c623a9f7011bb8f980"
+    }
+  ]
+}

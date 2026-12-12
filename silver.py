@@ -61,7 +61,7 @@ def solve(a,output=False,band=1.):
     noise_fraction=k[i]*w/measured[i]
     if output:
         print(f'tau0={np.exp(a):.0e}s max_relative_power_error={fit.fun:.5f} active={np.count_nonzero(w>1e-9)}')
-        print('  alphas',' '.join(f'{v:.4f}' for v in preds))
+        print('  local 20 Hz slope proxies',' '.join(f'{v:.4f}' for v in preds))
         print(f'  noise-weighted E at {t[i]:.2f}K: mean={e@noise_fraction:.4f} eV; fraction below .85 eV={sum(noise_fraction[e<.85]):.4f}')
     return e,w,fit.fun
 

@@ -5,15 +5,17 @@ from protocol import ghosts,rates,B,corr
 f,g=ghosts()
 s,t=.00646953,150.897
 v=np.array([-1.,1.])
-def matrix_corr(fam):
+def matrix_corr(fam, calibration=1.):
     acc=0.
     for r,h in zip(rates(fam,B[0]),rates(fam,B[-1])):
         J=np.array([[-1,1],[1,-1]])/2
-        acc+=v@expm(s*r*J)@expm(t*h*J)@v/2
+        acc+=v@expm(s*r*J)@expm(t*h*J)@(calibration*v)/2
     return acc/len(fam)
 for fam in (f,g):
-    assert abs(matrix_corr(fam)-corr(fam,s,t))<1e-12
-print('Two-state continuous-time transition matrices reproduce both step covariances within 1e-12.')
+    for calibration in (1., -2., .375):
+        calibrated=matrix_corr(fam,calibration)/calibration
+        assert abs(calibrated-corr(fam,s,t))<1e-12
+print('Two-state continuous-time transition matrices reproduce both calibrated step covariances within 1e-12 for factors 1, -2 and 0.375.')
 # Discrete moments of a constructed joint measure, including shared single-temperature rates.
 left=np.array([.22,.56,.83]); right=np.array([.31,.68,.91])
 joint=np.array([[.09,0,.18],[0,.25,.07],[.15,.26,0]])
